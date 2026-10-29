@@ -112,6 +112,8 @@ show-trash=false
 show-apps-at-top=true
 # Due to the fractional scaling setup, the Ubuntu Dock also needs to have a lower icon size (default 44). But also because the default is really big
 dash-max-icon-size=35
+# It's counter-intuitive for the user to see apps that they don't have open in the current workspace
+isolate-workspaces=true
 
 [org/gnome/shell/extensions/ding]
 # Force DING to use the top-right
@@ -159,11 +161,24 @@ pipeline='pipeline_overview'
 [org/gnome/shell/extensions/blur-my-shell/screenshot]
 pipeline='pipeline_overview'
 
+[org/gnome/shell/extensions/blur-my-shell/popup]
+blur=true
+# Higher blur than default for more moderate, mature effect. We're not trying to rice up everyone's desktop.
+sigma=40
+# This is for light mode, which is the default.
+#! Dark mode should be 0.35, but dynamic values aren't available in BMS
+brightness=1.00
+# To be consistent with Ubuntu
+menu-corner-radius=18
+quick-settings-corner-radius=18
+# Make sure it's completely circular, I don't know its height
+osd-corner-radius=36
+
 #* CONFIGURE: Hide Top Bar
 [org/gnome/shell/extensions/hidetopbar]
-# Disable intellihide
+# Enable intellihide for all windows, so that if any single window obstructs the top bar, it gets out of the way.
 enable-active-window=false
-enable-intellihide=false
+enable-intellihide=true
 # Enable hot corner even with the top bar hidden
 hot-corner=true
 # Show top bar when the mouse move towards the top of the screen, even when a fullscreen window is active, but don't automatically
