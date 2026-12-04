@@ -1,3 +1,9 @@
+base-files (14ubuntu6utile7.6) abstract; urgency=medium
+
+  * Update account-level CF Workers subdomain
+
+ -- Aaser Abd-el Sabour <proman4713@gmail.com>  Fri, 04 Dec 2026 20:03:50 +0200
+
 base-files (14ubuntu6utile7.5) abstract; urgency=medium
 
   * /etc/os-release: Add UBUNTU_VERSION_CODENAME for python-apt
