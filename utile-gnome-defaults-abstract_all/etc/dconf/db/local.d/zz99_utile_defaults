@@ -55,7 +55,10 @@ accel-profile='flat'
 disable-extension-version-validation=true
 # Default pinned apps
 favorite-apps=['org.gnome.Nautilus.desktop', 'brave-browser.desktop', 'org.gnome.Calendar.desktop', 'com.github.proman4713.utile-music.desktop', 'libreoffice-impress.desktop', 'libreoffice-calc.desktop', 'libreoffice-writer.desktop', 'snap-store_snap-store.desktop', 'org.gnome.Settings.desktop']
-# Enable Extensions (except Blur My Shell):
+# Enable Extensions:
+# Blur My Shell disabled so that people with weak hardware aren't forced to have it
+# TODO: GSConnect should be disabled so that it's not considered built-in 'bloat'
+#! Obviously, all of this is mainly decided in order to fit with my future settings app
 enabled-extensions=['hidetopbar@mathieu.bidon.ca', 'ding@rastersoft.com', 'ubuntu-dock@ubuntu.com', 'tiling-assistant@ubuntu.com', 'snapd-search-provider@canonical.com', 'web-search-provider@ubuntu.com', 'gsconnect@andyholmes.github.io', 'add-to-desktop@tommimon.github.com', 'just-perfection-desktop@just-perfection', 'all-in-one-clipboard@NiffirgkcaJ.github.com']
 
 [org/gnome/shell/keybindings]
@@ -143,6 +146,9 @@ opacity=220
 sigma=5
 # Whitelist Ptyxis
 whitelist=['org.gnome.Ptyxis', 'org.gnome.TextEditor', 'net.nokyan.Resources']
+
+[org/gnome/shell/extensions/blur-my-shell/hidetopbar]
+compatibility=true
 
 # Disable blur on extensions we don't use
 [org/gnome/shell/extensions/blur-my-shell/coverflow-alt-tab]
