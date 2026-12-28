@@ -57,7 +57,7 @@ disable-extension-version-validation=true
 favorite-apps=['org.gnome.Nautilus.desktop', 'brave-browser.desktop', 'org.gnome.Calendar.desktop', 'com.github.proman4713.utile-music.desktop', 'libreoffice-impress.desktop', 'libreoffice-calc.desktop', 'libreoffice-writer.desktop', 'snap-store_snap-store.desktop', 'org.gnome.Settings.desktop']
 # Enable Extensions:
 # Blur My Shell disabled so that people with weak hardware aren't forced to have it
-# TODO: GSConnect should be disabled so that it's not considered built-in 'bloat'
+# GSConnect enabled but not turned on so that it's not considered built-in 'bloat'
 #! Obviously, all of this is mainly decided in order to fit with my future settings app
 enabled-extensions=['hidetopbar@mathieu.bidon.ca', 'ding@rastersoft.com', 'ubuntu-dock@ubuntu.com', 'tiling-assistant@ubuntu.com', 'snapd-search-provider@canonical.com', 'web-search-provider@ubuntu.com', 'gsconnect@andyholmes.github.io', 'add-to-desktop@tommimon.github.com', 'just-perfection-desktop@just-perfection', 'all-in-one-clipboard@NiffirgkcaJ.github.com']
 
@@ -101,6 +101,9 @@ palette='Pixiefloss'
 [org/freedesktop/ibus/panel/emoji]
 unicode-hotkey=@as []
 hotkey=@as []
+
+[org/gnome/shell/extensions/gsconnect]
+enabled=false
 
 [org/gnome/shell/extensions/dash-to-dock]
 # Make the dock minimise/maximise apps when clicked there
@@ -180,6 +183,10 @@ quick-settings-corner-radius=18
 # Make sure it's completely circular, I don't know its height
 osd-corner-radius=36
 
+#* We don't have Dash to Panel
+[org/gnome/shell/extensions/blur-my-shell/dash-to-panel]
+blur-original-panel=false
+
 #* CONFIGURE: Hide Top Bar
 [org/gnome/shell/extensions/hidetopbar]
 # Enable intellihide for all windows, so that if any single window obstructs the top bar, it gets out of the way.
@@ -194,10 +201,6 @@ mouse-sensitive-fullscreen-window=true
 mouse-triggers-overview=false
 # Show the top bar in the overview
 show-in-overview=true
-
-#* We don't have Dash to Panel
-[org/gnome/shell/extensions/blur-my-shell/dash-to-panel]
-blur-original-panel=false
 
 #* CONFIGURE: Just Perfection Desktop
 [org/gnome/shell/extensions/just-perfection]

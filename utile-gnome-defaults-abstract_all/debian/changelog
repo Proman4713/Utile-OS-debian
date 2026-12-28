@@ -1,3 +1,9 @@
+utile-gnome-defaults (26.0.22) abstract; urgency=medium
+
+  * Set GSConnect to be turned off by default
+
+ -- Aaser Abd-el Sabour <proman4713@gmail.com>  Tue, 29 Dec 2026 00:20:15 +0200
+
 utile-gnome-defaults (26.0.21) abstract; urgency=medium
 
   * Remove unnecessary Dash to Panel BMS configuration
