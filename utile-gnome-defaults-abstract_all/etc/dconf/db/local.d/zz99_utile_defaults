@@ -195,6 +195,10 @@ mouse-triggers-overview=false
 # Show the top bar in the overview
 show-in-overview=true
 
+#* We don't have Dash to Panel
+[org/gnome/shell/extensions/blur-my-shell/dash-to-panel]
+blur-original-panel=false
+
 #* CONFIGURE: Just Perfection Desktop
 [org/gnome/shell/extensions/just-perfection]
 # Hide activities button, the entire existence of this button only serves to show the number of workspaces as well as act as a CTA to open the overview.

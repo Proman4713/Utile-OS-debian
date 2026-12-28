@@ -1,3 +1,9 @@
+utile-gnome-defaults (26.0.21) abstract; urgency=medium
+
+  * Remove unnecessary Dash to Panel BMS configuration
+
+ -- Aaser Abd-el Sabour <proman4713@gmail.com>  Mon, 28 Dec 2026 13:48:51 +0200
+
 utile-gnome-defaults (26.0.20) abstract; urgency=medium
 
   * Add Hide Top Bar compatibility to Blur My Shell
