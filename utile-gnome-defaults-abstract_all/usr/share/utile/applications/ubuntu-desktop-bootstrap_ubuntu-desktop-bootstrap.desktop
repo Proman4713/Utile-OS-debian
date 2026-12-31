@@ -1,0 +1,12 @@
+[Desktop Entry]
+X-SnapInstanceName=ubuntu-desktop-bootstrap
+Type=Application
+Version=1.0
+Name=Install Utile OS
+Comment=Install this system permanently to your hard disk
+Keywords=ubiquity;
+X-SnapAppName=ubuntu-desktop-bootstrap
+Exec=/snap/bin/ubuntu-desktop-bootstrap
+Icon=ubiquity
+Terminal=false
+Categories=GTK;System;Settings;
