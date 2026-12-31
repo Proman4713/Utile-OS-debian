@@ -1,3 +1,9 @@
+base-files (14ubuntu6utile7.7) abstract; urgency=medium
+
+  * logos: Change Utile logo to transparent variant
+
+ -- Aaser Abd-el Sabour <proman4713@gmail.com>  Thu, 31 Dec 2026 19:24:31 +0200
+
 base-files (14ubuntu6utile7.6) abstract; urgency=medium
 
   * Update account-level CF Workers subdomain
