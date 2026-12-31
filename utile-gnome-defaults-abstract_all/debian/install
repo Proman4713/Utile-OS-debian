@@ -1,2 +1,7 @@
+logout-sound.service ./usr/lib/systemd/user/
+fastfetch-utile.jsonc ./usr/share/fastfetch/presets/utile.jsonc
+icons/* ./usr/share/utile/icons/
+applications/* ./usr/share/utile/applications/
+dconf.local ./etc/dconf/db/local.d/zz99_utile_defaults
+dconf.gdm ./etc/dconf/db/gdm.d/zz99_utile_defaults
 etc/ ./
-usr/ ./
