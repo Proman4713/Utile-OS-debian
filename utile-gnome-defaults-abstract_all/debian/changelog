@@ -1,4 +1,10 @@
-utile-gnome-defaults (26.0.26) UNRELEASED; urgency=medium
+utile-gnome-defaults (26.0.27) abstract; urgency=medium
+
+  * Switch to dh-exec to properly rename installs
+
+ -- Aaser Abd-el Sabour <proman4713@gmail.com>  Thu, 31 Dec 2026 16:35:24 +0200
+
+utile-gnome-defaults (26.0.26) abstract; urgency=medium
 
   * Flatten directory structure
 

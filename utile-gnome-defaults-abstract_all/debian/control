@@ -12,3 +12,4 @@ Description: Utile OS Default GNOME Configurations
  .
  This package is installed by default in Utile OS.
 Depends: gnome-shell,pulseaudio-utils,yaru-theme-sound,${misc:Depends}
+Build-Depends: dh-exec
