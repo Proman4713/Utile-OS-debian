@@ -47,7 +47,7 @@ Index: python-apt-abstract_any/data/templates/utile.info.in
 +RepositoryType: deb
 +BaseURI: https://proman4713.github.io/Utile-OS-apt
 +MatchURI: proman4713.github.io/Utile-OS-apt
-+Description: Utile OS 26 'Abstract Assembly'
++Description: Utile OS 27 'Abstract Assembly'
 +Component: main
 +_CompDescription: Officially supported
 +_CompDescriptionLong: Free and open-source software officially considered 'Utile' (useful)

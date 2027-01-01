@@ -1,3 +1,9 @@
+base-files (14ubuntu6utile7.12) abstract; urgency=medium
+
+  * /etc/issue{,.net}, /etc/{lsb,os}-release: Prepare for Utile 27 release (26.04.3)
+
+ -- Aaser Abd-el Sabour <proman4713@gmail.com>  Fri, 01 Jan 2027 15:23:27 +0200
+
 base-files (14ubuntu6utile7.11) abstract; urgency=medium
 
   * d/c: Add repository README URL to Utile copyright stanza

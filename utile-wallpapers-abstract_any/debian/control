@@ -6,7 +6,7 @@ Build-Depends: debhelper-compat (= 13)
 
 Package: utile-wallpapers
 Architecture: any
-Description: Wallpaper configuration for Utile OS 26 Abstract Assembly
+Description: Wallpaper configuration for Utile OS 27 Abstract Assembly
 Provides: ubuntu-wallpapers
 Replaces: ubuntu-wallpapers
 Conflicts: ubuntu-wallpapers

@@ -1,3 +1,9 @@
+python-apt (3.1.0ubuntu1.1-1utile2) abstract; urgency=medium
+
+  * Prepare for Utile 27 release (26.04.3)
+
+ -- Aaser Abd-el Sabour <proman4713@gmail.com>  Fri, 01 Jan 2027 15:25:21 +0200
+
 python-apt (3.1.0ubuntu1.1-1utile1) abstract; urgency=medium
 
   * New upstream release
