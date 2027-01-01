@@ -1,3 +1,9 @@
+utile-gnome-defaults (26.0.28) abstract; urgency=medium
+
+  * d/c: Update copyrights
+
+ -- Aaser Abd-el Sabour <proman4713@gmail.com>  Fri, 01 Jan 2027 04:02:41 +0200
+
 utile-gnome-defaults (26.0.27) abstract; urgency=medium
 
   * Switch to dh-exec to properly rename installs
