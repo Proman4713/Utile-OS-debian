@@ -1,3 +1,9 @@
+base-files (14ubuntu6utile7.8) abstract; urgency=medium
+
+  * d/c: Update logo copyright
+
+ -- Aaser Abd-el Sabour <proman4713@gmail.com>  Fri, 01 Jan 2027 03:13:50 +0200
+
 base-files (14ubuntu6utile7.7) abstract; urgency=medium
 
   * logos: Change Utile logo to transparent variant
