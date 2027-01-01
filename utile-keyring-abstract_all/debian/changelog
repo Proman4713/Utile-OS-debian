@@ -1,3 +1,9 @@
+utile-keyring (2026.08.06.2) abstract; urgency=medium
+
+  * d/c: Add copyright file
+
+ -- Aaser Abd-el Sabour <proman4713@gmail.com>  Fri, 01 Jan 2027 04:29:30 +0200
+
 utile-keyring (2026.08.06.1) abstract; urgency=medium
 
   * Initial move to debuild/dch
