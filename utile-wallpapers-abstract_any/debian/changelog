@@ -1,3 +1,9 @@
+utile-wallpapers (26.0.1) abstract; urgency=medium
+
+  * d/c: Update copyright comment
+
+ -- Aaser Abd-el Sabour <proman4713@gmail.com>  Fri, 01 Jan 2027 04:34:39 +0200
+
 utile-wallpapers (26.0.0) abstract; urgency=medium
 
   * Add copyright info
